@@ -16,7 +16,7 @@ Send push notifications to mobile devices. Supports:
 ## Installation
 
 ```scala
-libraryDependencies += "com.malliina" %% "mobile-push" % "3.20.2"
+libraryDependencies += "com.malliina" %% "mobile-push" % "3.20.3"
 ```
 
 ## Usage
